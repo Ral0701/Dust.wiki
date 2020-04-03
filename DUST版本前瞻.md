@@ -1,4 +1,4 @@
-****DUST-Awake in sleep 0.0.1beta  
+DUST-Awake in sleep 0.0.1beta  
 注:带有b、a等字母为后缀的通常为测试包  
 -更新了近三十个左右的自定物品  
 -IWC(世界合成)将会是转换资源的主要途径  
